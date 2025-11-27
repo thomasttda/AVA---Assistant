@@ -1,0 +1,7 @@
+{
+  "name": "Ava Assistant",
+  "description": "A comprehensive AI aggregator and personal assistant featuring direct Gemini integration and access to various AI tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
